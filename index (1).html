@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Skyline Digital</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+background: linear-gradient(-45deg,#000000,#050520,#000000,#001f2f);
+background-size: 400% 400%;
+animation: bg 10s infinite alternate;
+color:white;
+text-align:center;
+}
+
+@keyframes bg{
+0%{background-position:0% 50%;}
+100%{background-position:100% 50%;}
+}
+
+/* NAVBAR */
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 20px;
+background:#000;
+box-shadow:0 0 15px #00f2ff;
+position:sticky;
+top:0;
+}
+
+nav h1{
+color:#00f2ff;
+text-shadow:0 0 10px #00f2ff;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:0 10px;
+}
+
+/* HERO */
+.hero{
+padding:80px 20px;
+}
+
+.hero h2{
+font-size:32px;
+color:#00f2ff;
+text-shadow:0 0 20px #00f2ff;
+}
+
+.hero p{
+margin-top:15px;
+font-size:18px;
+opacity:0.8;
+}
+
+/* SERVICES */
+.services{
+padding:40px 10px;
+}
+
+.grid{
+display:grid;
+grid-template-columns: repeat(auto-fit,minmax(140px,1fr));
+gap:20px;
+width:90%;
+margin:auto;
+}
+
+.card{
+background:#111;
+padding:20px;
+border-radius:15px;
+box-shadow:0 0 15px #00f2ff;
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 30px #00f2ff;
+}
+
+/* PORTFOLIO */
+.portfolio{
+padding:40px 20px;
+}
+
+.port-box{
+background:#111;
+margin:15px auto;
+padding:20px;
+border-radius:15px;
+width:90%;
+box-shadow:0 0 15px #00f2ff;
+}
+
+/* CONTACT */
+.contact{
+padding:40px 20px;
+}
+
+input,textarea{
+width:90%;
+padding:12px;
+margin:8px 0;
+border-radius:8px;
+border:none;
+outline:none;
+}
+
+button{
+padding:12px 30px;
+background:#00f2ff;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+
+button:hover{
+background:#00bcd4;
+}
+
+/* WhatsApp */
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px;
+border-radius:50%;
+font-size:22px;
+text-decoration:none;
+box-shadow:0 0 15px #25D366;
+}
+
+footer{
+padding:20px;
+margin-top:30px;
+background:#000;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<h1>Skyline Digital</h1>
+<div>
+<a href="#services">Services</a>
+<a href="#portfolio">Portfolio</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<section class="hero">
+<h2>We Build Digital Experiences</h2>
+<p>Website • Design • Marketing • Editing</p>
+</section>
+
+<section class="services" id="services">
+<h2>Our Services</h2>
+<div class="grid">
+<div class="card">Website Development</div>
+<div class="card">Graphic Design</div>
+<div class="card">Photo Editing</div>
+<div class="card">Video Editing</div>
+<div class="card">SEO Optimization</div>
+<div class="card">Social Media Marketing</div>
+</div>
+</section>
+
+<section class="portfolio" id="portfolio">
+<h2>Our Portfolio</h2>
+<div class="port-box">Project 1 - Business Website</div>
+<div class="port-box">Project 2 - Logo Design</div>
+<div class="port-box">Project 3 - Social Media Ads</div>
+</section>
+
+<section class="contact" id="contact"> <section style="padding:40px 20px; text-align:center;">
+<h2 style="color:#00ffff;">Our Editing Work</h2>
+
+<iframe width="90%" height="250"
+src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+frameborder="0"
+allowfullscreen>
+</iframe>
+
+</section>
+<h2>Contact Us</h2>
+<p>Email: satyamvishv101@gmail.com</p>
+<p>WhatsApp: 9201745876</p>
+
+<input type="text" placeholder="Your Name">
+<input type="email" placeholder="Your Email">
+<textarea rows="5" placeholder="Your Message"></textarea>
+<br>
+<button>Send Message</button>
+</section>
+
+<footer>
+© 2026 Skyline Digital | All Rights Reserved
+</footer>
+
+<a class="whatsapp" href="https://wa.me/919201745876" target="_blank">💬</a>
+
+</body>
+</html>
